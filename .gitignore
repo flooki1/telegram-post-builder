@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+*.env
+!.env.example
+
+# SQLite databases & Telethon sessions
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite3
+*.session
+*.session-journal
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Logs
+logs/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
