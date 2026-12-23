@@ -1,5 +1,15 @@
 # Telegram Post Builder Bot
 
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-aiosqlite-003B57?logo=sqlite&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Release](https://img.shields.io/badge/Release-v1.0.0-blue)
+
+> **English Overview:** A modular Telegram admin bot for building, formatting, and publishing channel posts via a step-by-step wizard (Media → Text → Proxy/Config → Preview → Publish) plus an **Auto-Pilot mode** that monitors source channels, removes source ads/IDs, and prepares clean drafts. Built with `Python`, `aiogram`, `Telethon`, and `SQLite`.
+
+---
+
 ربات تلگرامی اختصاصی ادمین/مالک برای ساخت و انتشار سریع پست در یک کانال، با یک ویزارد مرحله‌به‌مرحله (رسانه → متن → پروکسی → پیش‌نمایش → انتشار).
 
 ## ویژگی‌ها
